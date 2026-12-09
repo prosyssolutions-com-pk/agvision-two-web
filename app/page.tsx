@@ -1,69 +1,129 @@
-import Image from "next/image";
+import Link from 'next/link';
+import { Camera, Cpu, FileSpreadsheet, CheckCircle2, AlertTriangle, XCircle } from 'lucide-react';
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
+    <div>
+      {/* Hero Section */}
+      <section className="bg-gradient-to-b from-green-50/80 to-slate-50 py-14 sm:py-20 px-4">
+        <div className="max-w-5xl mx-auto text-center">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-green-100 text-green-800 text-xs font-bold mb-6">
+            <span>AgVision Two • Multi-Tenant Export Intelligence</span>
+          </div>
+          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
+            AI Quality Grading for{' '}
+            <span className="text-green-600">Global Agricultural Exports</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+          <p className="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto">
+            Capture produce scans on mobile, verify export grades with computer vision, track daily PKR &amp; USD mandi valuations, and generate verified PDF certificates.
+          </p>
+
+          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+            <Link
+              href="/signup"
+              className="w-full sm:w-auto px-7 py-3.5 text-base font-bold text-white bg-green-600 hover:bg-green-700 rounded-xl shadow-sm transition-colors"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              Register Packhouse
+            </Link>
+            <Link
+              href="/dashboard"
+              className="w-full sm:w-auto px-7 py-3.5 text-base font-bold text-white bg-blue-700 hover:bg-blue-800 rounded-xl shadow-sm transition-colors"
             >
-              Learning
-            </a>{" "}
-            center.
+              Open Live Dashboard
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* 3-Step Workflow */}
+      <section className="py-12 px-4 max-w-6xl mx-auto">
+        <div className="text-center mb-10">
+          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">How AgVision Works</h2>
+          <p className="text-sm sm:text-base text-slate-600 mt-1">
+            From warehouse floor to international export certificate in three steps.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+            <div className="w-12 h-12 rounded-xl bg-green-100 text-green-700 flex items-center justify-center mb-4">
+              <Camera className="w-6 h-6" />
+            </div>
+            <h3 className="text-lg font-bold text-slate-900">1. Mobile Field Scan</h3>
+            <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+              Packhouse operators snap produce crates using the AgVision Flutter mobile app with instant cloud compression.
+            </p>
+          </div>
+
+          <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+            <div className="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center mb-4">
+              <Cpu className="w-6 h-6" />
+            </div>
+            <h3 className="text-lg font-bold text-slate-900">2. AI Vision Quality Audit</h3>
+            <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+              Gemini Vision inspects shape, skin blemishes, and freshness—assigning exact texture scores and defect notes.
+            </p>
+          </div>
+
+          <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+            <div className="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+              <FileSpreadsheet className="w-6 h-6" />
+            </div>
+            <h3 className="text-lg font-bold text-slate-900">3. Dual-Currency BI &amp; PDF</h3>
+            <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+              Managers enter daily PKR rates, convert Crate/Kg/Ton volumes, and export dual-currency PKR &amp; USD PDF receipts.
+            </p>
+          </div>
         </div>
-      </main>
+      </section>
+
+      {/* Grading Standards Preview */}
+      <section className="py-12 px-4 max-w-6xl mx-auto">
+        <div className="text-center mb-10">
+          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">Strict Export Grading Tiers</h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="bg-white p-6 rounded-2xl border-2 border-green-500/30 shadow-sm">
+            <div className="flex items-center justify-between mb-3">
+              <span className="px-3 py-1 text-xs font-bold rounded-full bg-green-100 text-green-800">
+                Grade A
+              </span>
+              <CheckCircle2 className="w-5 h-5 text-green-600" />
+            </div>
+            <p className="text-2xl font-extrabold text-slate-900">90.0% – 100%</p>
+            <p className="mt-2 text-sm text-slate-600">
+              Premium export quality with uniform shape, zero blemishes, zero sprouts, and crisp skin texture.
+            </p>
+          </div>
+
+          <div className="bg-white p-6 rounded-2xl border-2 border-amber-500/30 shadow-sm">
+            <div className="flex items-center justify-between mb-3">
+              <span className="px-3 py-1 text-xs font-bold rounded-full bg-amber-100 text-amber-800">
+                Grade B
+              </span>
+              <AlertTriangle className="w-5 h-5 text-amber-600" />
+            </div>
+            <p className="text-2xl font-extrabold text-slate-900">70.0% – 89.9%</p>
+            <p className="mt-2 text-sm text-slate-600">
+              Commercial domestic or regional grade with minor surface dirt, slight scratches, or uneven sizing.
+            </p>
+          </div>
+
+          <div className="bg-white p-6 rounded-2xl border-2 border-red-500/30 shadow-sm">
+            <div className="flex items-center justify-between mb-3">
+              <span className="px-3 py-1 text-xs font-bold rounded-full bg-red-100 text-red-800">
+                Reject
+              </span>
+              <XCircle className="w-5 h-5 text-red-600" />
+            </div>
+            <p className="text-2xl font-extrabold text-slate-900">Below 70.0%</p>
+            <p className="mt-2 text-sm text-slate-600">
+              Visible rot, mold, severe bruising, or sprouting—automatically separated from export shipments.
+            </p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

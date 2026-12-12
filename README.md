@@ -34,9 +34,12 @@
 | :---: | :---: |
 | ![BI Dashboard Preview](./screen_shots/BI-dashboard.png) | ![Reports Preview](./screen_shots/grade-volume.png) |
 | Hero | About |
-| ![Home](./screen_shots/home.png) | ![Reports Preview](./screen_shots/about.png) |
+| ![Home](./screen_shots/home.png) | ![About](./screen_shots/about.png) |
 | Operator | PDF |
-| ![Home](./screen_shots/create-mobile-operator-account.png) | ![Reports Preview](./screen_shots/PDF-Mobile-Operator.png) |
+| ![Mobile Operator](./screen_shots/create-mobile-operator-account.png) | ![PDF](./screen_shots/PDF-Mobile-Operator.png) |
+| Gratde & volume  |Contact|
+|![Grade Volume](./screen_shots/grade-volume.png) | !
+|![contact](./screen_shots/contact.png) |
 ---
 
 ## 🛠️ Tech Stack

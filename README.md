@@ -38,8 +38,8 @@
 | Operator | PDF |
 | ![Mobile Operator](./screen_shots/create-mobile-operator-account.png) | ![PDF](./screen_shots/PDF-Mobile-Operator.png) |
 | Gratde & volume  |Contact|
-|![Grade Volume](./screen_shots/grade-volume.png) | !
-|![contact](./screen_shots/contact.png) |
+| ![Grade Volume](./screen_shots/grade-volume.png) | ![contact](./screen_shots/contact.png) | 
+
 ---
 
 ## 🛠️ Tech Stack

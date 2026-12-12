@@ -4,7 +4,7 @@ import { Camera, Cpu, FileSpreadsheet, CheckCircle2, AlertTriangle, XCircle, Sma
 
 // Replace YOUR_GITHUB_APK_URL below with your copied GitHub Releases link
 const APK_DOWNLOAD_URL =
-  'https://github.com';
+  'https://github.com/releases/download/v1.0.0/AgVision_Two_v1.0.0.apk';
   
 export default function HomePage() {
   return (

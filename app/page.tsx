@@ -1,6 +1,11 @@
 import Link from 'next/link';
-import { Camera, Cpu, FileSpreadsheet, CheckCircle2, AlertTriangle, XCircle } from 'lucide-react';
+import { Camera, Cpu, FileSpreadsheet, CheckCircle2, AlertTriangle, XCircle, Smartphone } from 'lucide-react';
 
+
+// Replace YOUR_GITHUB_APK_URL below with your copied GitHub Releases link
+const APK_DOWNLOAD_URL =
+  'https://github.com';
+  
 export default function HomePage() {
   return (
     <div>
@@ -25,14 +30,27 @@ export default function HomePage() {
             >
               Register Packhouse
             </Link>
+            
             <Link
               href="/dashboard"
               className="w-full sm:w-auto px-7 py-3.5 text-base font-bold text-white bg-blue-700 hover:bg-blue-800 rounded-xl shadow-sm transition-colors"
             >
               Open Live Dashboard
             </Link>
+
+             <a
+              href={APK_DOWNLOAD_URL}
+              download="AgVision-Two-v1.0.0.apk"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-base font-bold text-slate-900 bg-white hover:bg-slate-100 border-2 border-slate-300 rounded-xl shadow-sm transition-colors"
+            >
+              <Smartphone className="w-5 h-5 text-green-600" />
+              Download Android App (v1.0)
+            </a>
           </div>
+
+          
         </div>
+
       </section>
 
       {/* 3-Step Workflow */}
